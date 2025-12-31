@@ -1,0 +1,122 @@
+[
+    {
+        "id": "CUST001",
+        "name": "Sharma Electronics",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "address": "Shop 12, Karol Bagh",
+        "contact": "+91 98765 43210",
+        "location": {
+            "lat": 28.6519,
+            "lng": 77.1909
+        }
+    },
+    {
+        "id": "CUST002",
+        "name": "Patel Distributors",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "address": "Laxmi Nagar, East Delhi",
+        "contact": "+91 98765 43211",
+        "location": {
+            "lat": 28.6366,
+            "lng": 77.2773
+        }
+    },
+    {
+        "id": "CUST003",
+        "name": "Gupta Traders",
+        "city": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "address": "Nehru Nagar, Ghaziabad",
+        "contact": "+91 98765 43212",
+        "location": {
+            "lat": 28.6692,
+            "lng": 77.4538
+        }
+    },
+    {
+        "id": "CUST004",
+        "name": "Kumar Enterprises",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "address": "Rohini Sector 7",
+        "contact": "+91 98765 43213",
+        "location": {
+            "lat": 28.7134,
+            "lng": 77.1340
+        }
+    },
+    {
+        "id": "CUST005",
+        "name": "Singh Hardware",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "address": "Rajouri Garden",
+        "contact": "+91 98765 43214",
+        "location": {
+            "lat": 28.6415,
+            "lng": 77.1209
+        }
+    },
+    {
+        "id": "CUST006",
+        "name": "Reddy Supplies",
+        "city": "Noida",
+        "state": "Uttar Pradesh",
+        "address": "Sector 18, Noida",
+        "contact": "+91 98765 43215",
+        "location": {
+            "lat": 28.5708,
+            "lng": 77.3260
+        }
+    },
+    {
+        "id": "CUST007",
+        "name": "Mehta Trading Co",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "address": "Dwarka Sector 10",
+        "contact": "+91 98765 43216",
+        "location": {
+            "lat": 28.5867,
+            "lng": 77.0565
+        }
+    },
+    {
+        "id": "CUST008",
+        "name": "Desai Wholesale",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "address": "Okhla Industrial Area Phase 2",
+        "contact": "+91 98765 43217",
+        "location": {
+            "lat": 28.5355,
+            "lng": 77.2757
+        }
+    },
+    {
+        "id": "CUST009",
+        "name": "Joshi Retail",
+        "city": "Faridabad",
+        "state": "Haryana",
+        "address": "Sector 15, Faridabad",
+        "contact": "+91 98765 43218",
+        "location": {
+            "lat": 28.4089,
+            "lng": 77.3178
+        }
+    },
+    {
+        "id": "CUST010",
+        "name": "Verma Stores",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "address": "Pitampura",
+        "contact": "+91 98765 43219",
+        "location": {
+            "lat": 28.7033,
+            "lng": 77.1322
+        }
+    }
+]
