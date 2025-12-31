@@ -108,6 +108,18 @@ export function getCustomerVisits(customerId) {
 }
 
 /**
+ * Get the last visit for a specific customer
+ * @param {string} customerId
+ * @returns {Object|null} Last visit object or null
+ */
+export function getLastVisit(customerId) {
+    const visits = getCustomerVisits(customerId);
+    if (visits.length === 0) return null;
+
+    return visits.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp))[0];
+}
+
+/**
  * Get visit statistics
  * @returns {Object} Statistics object with counts
  */
@@ -212,4 +224,27 @@ export function clearReimbursement() {
  */
 export function formatCurrency(amount) {
     return `₹${amount.toFixed(2)}`;
+}
+
+const PLAN_STORAGE_KEY = 'daily_plan';
+
+/**
+ * Save daily plan
+ * @param {Object} plan - { date, customers, routeStats }
+ */
+export function saveDailyPlan(plan) {
+    localStorage.setItem(PLAN_STORAGE_KEY, JSON.stringify(plan));
+}
+
+/**
+ * Get daily plan
+ * @returns {Object|null}
+ */
+export function getDailyPlan() {
+    try {
+        const stored = localStorage.getItem(PLAN_STORAGE_KEY);
+        return stored ? JSON.parse(stored) : null;
+    } catch (error) {
+        return null;
+    }
 }
